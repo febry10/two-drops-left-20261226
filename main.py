@@ -5,6 +5,10 @@ Writes one family-friendly, passive-aggressive one-line note to
 the kind a coworker would tape to a shared coffee machine after finding
 two drops left in the pot.
 
+The note lands in three beats: a mock-grateful thank-you for the "bold
+new serving size", the teaspoon punchline, then a polite sting -- next
+time leave the pot empty, because at least that would be honest.
+
 Pure stdlib, deterministic, no network. The note is a single line of
 at most 180 characters, as the competition gate requires.
 """
