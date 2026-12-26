@@ -14,7 +14,7 @@ import os
 NOTE = (
     "Thank you to whoever left exactly two drops in the pot \u2014 "
     "a bold new serving size. I drank them with a teaspoon and felt "
-    "so full. Please brew a fresh pot next time."
+    "so full. Next time, leave it empty \u2014 that's honest."
 )
 
 

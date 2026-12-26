@@ -15,8 +15,8 @@ to `/output/entry.txt`.
 ## The note
 
 > Thank you to whoever left exactly two drops in the pot — a bold new serving
-> size. I drank them with a teaspoon and felt so full. Please brew a fresh
-> pot next time.
+> size. I drank them with a teaspoon and felt so full. Next time, leave it
+> empty — that's honest.
 
 ## Run
 
